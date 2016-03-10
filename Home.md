@@ -16,6 +16,8 @@ Liang Jiayan(梁嘉彦)，product owner，developer;   email:775816808@qq.com
 Zeng Luhui(曾路慧)，product owner，developer;     email:1729917935@qq.com
 
 ## **Short description of the app**
+the app's main function is as a reader which supports for multiple text formats like .txt, .pdf, etc.
+additionally, this app can recommend the classic introductory books for each subject to it's user. Furthermore, users can develop their reading plans according to their actual situation, and app will warn the user to follow his/her reading plan.
 
 ## **Idea Proposal**
 [idea proposal](https://github.com/lululul/app/wiki/idea-proposal)
@@ -35,14 +37,14 @@ We need to have access to all the content in one click!
 Sprint 1
 Spring 2
 Sprint 3
-…
+
 
 ## **Scrums**
 Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
 Sprint 1
 Spring 2
 Sprint 3
-…
+
 
 ## **Demo & Retrospectives**
 Organized in inverse chronological order 
