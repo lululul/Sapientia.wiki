@@ -5,11 +5,14 @@ the following is some descriptions about our idea.
 ## **App name:**
 Sapientia
 
-## **Team **
+## **Team**
 Team members：
-Ye Jianfen(叶剑锋)，scrum master, developer;      email:
-Chen Dexi(陈德喜)，developer;                     email:
-Liang Jiayan(梁嘉彦)，product owner，developer;   email:
+Ye Jianfen(叶剑锋)，scrum master, developer;      email:443755990@qq.com
+
+Chen Dexi(陈德喜)，developer;                     email:woshichendexi@qq.com
+
+Liang Jiayan(梁嘉彦)，product owner，developer;   email:775816808@qq.com
+
 Zeng Luhui(曾路慧)，product owner，developer;     email:1729917935@qq.com
 
 ## **Short description of the app**
