@@ -1,1 +1,75 @@
 lulu create it on march 8th,2016 for our design of Soft Engineering curriculum....
+
+the following is some descriptions about our idea.
+
+## **App name:**
+Sapientia
+
+## **Team **
+Team members：
+Ye Jianfen(叶剑锋)，scrum master, developer;      email:
+Chen Dexi(陈德喜)，developer;                     email:
+Liang Jiayan(梁嘉彦)，product owner，developer;   email:
+Zeng Luhui(曾路慧)，product owner，developer;     email:1729917935@qq.com
+
+## **Short description of the app**
+
+## **Idea Proposal**
+Link
+
+## **Product Backlog**
+Link to the issues labelled by ‘Product Backlog’
+
+## **Architecture & Design**
+Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+
+## **Content**
+Link to the content (questionnaire, pictures, links etc…)
+This may be in GitHub issues and labelled as Content
+We need to have access to all the content in one click!
+
+## **Sprint Planning**
+Sprint 1
+Spring 2
+Sprint 3
+…
+
+## **Scrums**
+Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
+Sprint 1
+Spring 2
+Sprint 3
+…
+
+## **Demo & Retrospectives**
+Organized in inverse chronological order 
+Demo & Retrospectives 3
+Demo & Retrospectives 2
+Demo & Retrospectives 1
+…
+
+## **Code**
+Link to the code. Be sure that all team members contribute to the code.
+
+## **Testing**
+Link to bug reports organized by sprint
+Sprint 1
+Sprint 2
+Sprint 3
+…
+Reports on testing
+
+## **Process description**
+Reflection on the process used during the project (to be done at the end of the semester)
+
+## **Communications**
+Description of all the team communication (chats, face-to-face meetings, SMS, social networks…) 
+
+## **Calendar** 
+Link
+
+## **Tools**
+List of tools for the project organized by Project Management, Technical and Communications tools
+List all the tools
+
+
