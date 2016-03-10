@@ -15,7 +15,7 @@ Zeng Luhui(曾路慧)，product owner，developer;     email:1729917935@qq.com
 ## **Short description of the app**
 
 ## **Idea Proposal**
-Link
+[idea proposal](https://github.com/lululul/app/wiki/idea-proposal)
 
 ## **Product Backlog**
 Link to the issues labelled by ‘Product Backlog’
