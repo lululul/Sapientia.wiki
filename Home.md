@@ -33,15 +33,17 @@ Link to the content (questionnaire, pictures, links etc…)
 This may be in GitHub issues and labelled as Content
 We need to have access to all the content in one click!
 
-## **Sprint Planning**
-Sprint 1
-Spring 2
-Sprint 3
-
 
 ## **Scrums**
-Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
+
+scrum meeting 2016/03/11
+  
+  讨论app的开发方向，确定了app的开发内容。分析了app用户的需求，根据需求制定了product backlog。商量下两周的开发进程,分配任务。
+
 Sprint 1
+  sprint planning
+  sprint meeting
+  sprint meeting
 Spring 2
 Sprint 3
 
