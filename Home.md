@@ -36,10 +36,8 @@ We need to have access to all the content in one click!
 
 ## **Scrums**
 
-scrum meeting 2016/03/11
+[scrum meeting 2016/03/11](https://github.com/lululul/Sapientia/wiki/scrum-meeting-2016-03-11)
   
-  讨论app的开发方向，确定了app的开发内容。分析了app用户的需求，根据需求制定了product backlog。商量下两周的开发进程,分配任务。
-
 Sprint 1
   sprint planning
   sprint meeting
