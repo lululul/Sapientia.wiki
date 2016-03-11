@@ -37,13 +37,8 @@ We need to have access to all the content in one click!
 ## **Scrums**
 
 [scrum meeting 2016/03/11](https://github.com/lululul/Sapientia/wiki/scrum-meeting-2016-03-11)
-  
-Sprint 1
-  sprint planning
-  sprint meeting
-  sprint meeting
-Spring 2
-Sprint 3
+
+[Sprint1](https://github.com/lululul/Sapientia/wiki/Sprint1)
 
 
 ## **Demo & Retrospectives**
