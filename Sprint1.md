@@ -1,2 +1,2 @@
-# Sprint planning
-## ss
+## Sprint planning
+
