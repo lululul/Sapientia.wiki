@@ -19,7 +19,7 @@
 
 6.How will this app solve the tackled problem/s? Please provide a vision statement.
   
-  Good good study,day day up!
+  用了这个app后，人们随时随地都可以阅读，而不再是携带厚重的实体书本。同时，自学和进修的人，不需要再迷茫地在网络上寻找各种各样的学习建议，不需要再被论坛上的各类建议搞得不知所措，根据我们提供的，由专业人士、优秀教师的制定的路线，能够轻松地开展学习。
 
 7.What are the major features of the app?
   
