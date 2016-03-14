@@ -1,3 +1,4 @@
+![Use case image](http://cl.ly/2Q1V3Y361w0Y)!()[]
 |id|story|priority|
 |-----|:----:|:----:|
 |1     | 作为一个用户，我希望可以拥有自己的注册账号     |   3   |
