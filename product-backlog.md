@@ -1,4 +1,6 @@
-![Use case image](http://cl.ly/2Q1V3Y361w0Y)!()[]
+![用例图](<A HREF=http://v1.freep.cn/3tb_1603142043212hy2512293.png TARGET=_BLANK><img border=0 SRC=http://v1.freep.cn/3tb_1603142043212hy2512293.png></A>)
+
+
 |id|story|priority|
 |-----|:----:|:----:|
 |1     | 作为一个用户，我希望可以拥有自己的注册账号     |   3   |
