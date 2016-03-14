@@ -1,5 +1,5 @@
 
-![用例图](http://cl.ly/fOZn)
+![用例图](http://pan.baidu.com/s/1bnPWPuZ)
 
 |id|story|priority|
 |-----|:----:|:----:|
