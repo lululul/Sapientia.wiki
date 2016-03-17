@@ -13,4 +13,9 @@ us1-注册账户，用注册的用户登录到app。
 ##Assign the tasks to dev
 ### us1
 * T1
-
+    developer:陈德喜
+    time：一周
+* T2
+    developer:陈德喜
+    time：一周
+  
