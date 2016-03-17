@@ -1,5 +1,5 @@
 
-![用例图](http://d.pcs.baidu.com/thumbnail/b4dd9aa1cb70c52938680ff47ee2a29e?fid=2286189871-250528-1060896205176142&time=1457960400&rt=pr&sign=FDTAER-DCb740ccc5511e5e8fedcff06b081203-y1hUoN6NTyKkcheTTmzZ563WB0E%3D&expires=8h&chkv=0&chkbd=0&chkpc=&dp-logid=1713546397096998100&dp-callid=0&size=c710_u500&quality=100)
+![用例图](http://pan.baidu.com/s/1bnPWPuZ)
 
 |id|story|priority|
 |-----|:----:|:----:|
