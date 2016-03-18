@@ -40,7 +40,7 @@ We need to have access to all the content in one click!
 
 [Sprint1](https://github.com/lululul/Sapientia/wiki/Sprint1)
 
-[scrum meeting 2016/03/18]
+[scrum meeting 2016/03/18](https://github.com/lululul/Sapientia/wiki/Scrum-meeting-2016-03-18/_edit)
 
 ## **Demo & Retrospectives**
 Organized in inverse chronological order 
