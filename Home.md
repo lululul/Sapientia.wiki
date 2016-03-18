@@ -42,8 +42,6 @@ We need to have access to all the content in one click!
 
 [scrum meeting 2016/03/18](https://github.com/lululul/Sapientia/wiki/Scrum-meeting-2016-03-18)
 
-[Sprint2](https://github.com/lululul/Sapientia/wiki/Sprint2)
-
 ## **Demo & Retrospectives**
 Organized in inverse chronological order 
 Demo & Retrospectives 3
