@@ -26,10 +26,5 @@ us4-实现用户书架，可以添加自己喜欢的书籍。
     developer:叶剑锋
     time：一周
 
-* T5
-    developer:叶剑锋
-    time：一周
-* T6
-    developer:梁嘉彦
-    time：一周
+
   
