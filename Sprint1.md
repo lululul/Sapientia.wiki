@@ -1,6 +1,6 @@
 # Sprint planning
 ## Sprint goal
-us4-实现用户书架，可以添加自己喜欢的书籍。
+us2-实现用户书架，可以添加自己喜欢的书籍。
 
 ## Sprint Label
 
