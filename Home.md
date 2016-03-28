@@ -15,6 +15,7 @@ Liang Jiayan(梁嘉彦)，product owner，developer;   email:775816808@qq.com
 
 Zeng Luhui(曾路慧)，product owner，developer;     email:1729917935@qq.com
 
+
 ## **Short description of the app**
 the app's main function is as a reader which supports for multiple text formats like .txt, .pdf, etc.
 additionally, this app can recommend the classic introductory books for each subject to it's user. Furthermore, users can develop their reading plans according to their actual situation, and app will warn the user to follow his/her reading plan.
@@ -43,6 +44,8 @@ We need to have access to all the content in one click!
 [scrum meeting 2016/03/18](https://github.com/lululul/Sapientia/wiki/Scrum-meeting-2016-03-18)
 
 [scrum meeting 2016/03/25](https://github.com/lululul/Sapientia/wiki/scrum-meeting-2016-3-25)
+
+[Sprint2](https://github.com/lululul/Sapientia/wiki/Sprint2)
 
 ## **Demo & Retrospectives**
 Organized in inverse chronological order 
