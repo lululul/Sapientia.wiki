@@ -49,9 +49,7 @@ We need to have access to all the content in one click!
 
 ## **Demo & Retrospectives**
 Organized in inverse chronological order 
-Demo & Retrospectives 3
-Demo & Retrospectives 2
-Demo & Retrospectives 1
+[Demo & Retrospectives 1](https://github.com/lululul/Sapientia/wiki/video1)
 …
 
 ## **Code**
