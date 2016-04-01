@@ -1,5 +1,5 @@
 
-![用例图](http://yun.baidu.com/share/link?shareid=3410805004&uk=2286189871)
+![用例图](http://pan.baidu.com/s/1i5NIocP)
 
 |id|name|user|story|priority|
 |-----|:----:|:----:|:----:|:----:|
