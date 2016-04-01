@@ -1,5 +1,5 @@
 
-![用例图](http://pan.baidu.com/s/1i5NIocP)
+[用例图](http://pan.baidu.com/s/1i5NIocP)
 
 |id|name|user|story|priority|
 |-----|:----:|:----:|:----:|:----:|
