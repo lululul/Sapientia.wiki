@@ -27,8 +27,7 @@ additionally, this app can recommend the classic introductory books for each sub
 [product backlog](https://github.com/lululul/Sapientia/wiki/product-backlog)
 
 ## **Architecture & Design**
-Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
-
+![架构图1](http://pan.baidu.com/s/1bCRmWY)
 ## **Content**
 Link to the content (questionnaire, pictures, links etc…)
 This may be in GitHub issues and labelled as Content
