@@ -27,7 +27,7 @@ additionally, this app can recommend the classic introductory books for each sub
 [product backlog](https://github.com/lululul/Sapientia/wiki/product-backlog)
 
 ## **Architecture & Design**
-![架构图1](http://pan.baidu.com/s/1bCRmWY)
+[app系统架构图](http://pan.baidu.com/s/1nuPwbod#render-type=grid-view)
 ## **Content**
 Link to the content (questionnaire, pictures, links etc…)
 This may be in GitHub issues and labelled as Content
