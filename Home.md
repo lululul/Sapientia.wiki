@@ -28,6 +28,9 @@ additionally, this app can recommend the classic introductory books for each sub
 
 ## **Architecture & Design**
 [app系统架构图](http://pan.baidu.com/s/1nuPwbod#render-type=grid-view)
+
+[代码部署](http://pan.baidu.com/s/1qYgkUoG)
+
 ## **Content**
 Link to the content (questionnaire, pictures, links etc…)
 This may be in GitHub issues and labelled as Content
