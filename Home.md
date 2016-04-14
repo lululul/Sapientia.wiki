@@ -49,7 +49,7 @@ We need to have access to all the content in one click!
 
 [Sprint2](https://github.com/lululul/Sapientia/wiki/Sprint2)
 
-
+[scrum meeting 2016/04/08] (https://github.com/lululul/Sapientia/wiki/scrum-meeting-2016-4-8)
 
 [Sprint3](https://github.com/lululul/Sapientia/wiki/Sprint3)
 
