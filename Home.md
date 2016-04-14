@@ -49,6 +49,10 @@ We need to have access to all the content in one click!
 
 [Sprint2](https://github.com/lululul/Sapientia/wiki/Sprint2)
 
+
+
+[Sprint3](https://github.com/lululul/Sapientia/wiki/Sprint3)
+
 ## **Demo & Retrospectives**
 Organized in inverse chronological order 
 [Demo & Retrospectives 1](https://github.com/lululul/Sapientia/wiki/video1)
@@ -77,4 +81,3 @@ Link
 ## **Tools**
 List of tools for the project organized by Project Management, Technical and Communications tools
 List all the tools
-
