@@ -55,8 +55,10 @@ We need to have access to all the content in one click!
 
 ## **Demo & Retrospectives**
 Organized in inverse chronological order 
+
 [Demo1](https://github.com/lululul/Sapientia/wiki/video1)
-[Demo2]
+
+[Demo2](https://github.com/lululul/Sapientia/wiki/video2)
 …
 
 ## **Code**
