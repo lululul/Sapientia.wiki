@@ -1,6 +1,6 @@
 # Sprint planning
 ## Sprint goal
-us2-进入APP显示自己的书架，书架上罗列出本地内存上储存的书籍，点击书籍的对应的项目栏可以进入阅读界面进行阅读。
+us2-本地阅读。
 
 ## Sprint Label
 
